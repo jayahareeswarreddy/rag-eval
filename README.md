@@ -11,6 +11,7 @@ labelled questions, with every generated sentence verified against the
 passage it cites. Upload your own documents and query them from the browser.
 
 **Live demo → [rag-eval-7psf.onrender.com](https://rag-eval-7psf.onrender.com)**
+(Hosted on a free tier: after it has been idle, the first load takes about 45 seconds while the server wakes up.)
 
 ---
 
