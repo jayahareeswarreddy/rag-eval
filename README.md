@@ -13,7 +13,7 @@ passage it cites. Upload your own documents and query them from the browser.
 **Result:** splitting Python code at function and class boundaries instead of fixed-size windows raised BM25 top-1 accuracy from **86% to 96%** (27 configurations, 150 development questions). Pure keyword search also beat hybrid retrieval on this data. Details in [What was found](#what-was-found).
 
 **Live demo → [rag-eval-7psf.onrender.com](https://rag-eval-7psf.onrender.com)**
-(Hosted on a free tier: after it has been idle, the first load takes about 45 seconds while the server wakes up.)
+(Hosted on a free tier: after it has been idle, the first load can take over a minute (measured at 77 seconds) while the server wakes up. After that it answers in under a second.)
 
 ---
 
