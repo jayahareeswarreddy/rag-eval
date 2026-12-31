@@ -15,6 +15,10 @@ passage it cites. Upload your own documents and query them from the browser.
 **Live demo → [rag-eval-7psf.onrender.com](https://rag-eval-7psf.onrender.com)**
 (Hosted on a free tier: after it has been idle, the first load can take over a minute (measured at 77 seconds) while the server wakes up. After that it answers in under a second.)
 
+![Search a question with three methods, ask for an answer where every claim is checked against its source, then see which setup scored best](docs/demo.gif)
+
+*Recorded on the live demo: three search methods on one question, an answer with every claim checked against its citation, and the experiment table.*
+
 ---
 
 ## Why measure retrieval at all
